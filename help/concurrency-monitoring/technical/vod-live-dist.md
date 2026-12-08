@@ -4,11 +4,9 @@ description: Cómo distinguir entre VOD y contenido en directo en la monitorizac
 exl-id: 51ba686a-7c1f-4403-9e8e-cd247bf9e345
 source-git-commit: ed340643e807d786638d59f9bf07d73b7f909a72
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
-
 ---
-
 # Cómo distinguir entre VOD y contenido en directo en la monitorización de concurrencia {#dist-vod-live}
 
 **Q:** ¿Puede el servicio de monitoreo de concurrencia distinguir entre el tipo de contenido que se está reproduciendo (contenido en vivo vs. Vídeo bajo demanda)?
